@@ -1,0 +1,14 @@
+// Cloudflare Workers settings for this site (used by `npm run deploy` and Workers Builds).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "canvision-website",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": { "enabled": true },
+  "upload_source_maps": true
+}
