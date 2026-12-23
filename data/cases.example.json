@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "CV-2026-0001",
+    "phone_last4": "4321",
+    "first_name": "Gurpreet",
+    "service": "Student Visa",
+    "country": "Canada",
+    "stage": "documents",
+    "status_note": "Offer letter received. Collecting financial documents.",
+    "next_step": "Bring your GIC certificate and bank statements to the office.",
+    "updated_at": "2026-11-05",
+    "official_tracker": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-status.html"
+  }
+]
